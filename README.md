@@ -87,11 +87,12 @@
 ### Contribution Activity
 
 <div align="center">
-  <a href="https://github.com/i4yush">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=i4yush&bg_color=050208&color=c084fc&line=a855f7&point=f7f3ff&area=true&area_color=581c87&hide_border=true&custom_title=Execution%20Graph" width="100%" alt="Ayush Malviya GitHub Activity Graph" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/i4yush/i4yush/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/i4yush/i4yush/output/github-snake.svg" />
+    <img alt="Ayush Malviya GitHub Contribution Snake" src="https://raw.githubusercontent.com/i4yush/i4yush/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
-
 ---
 
 <div align="center">
